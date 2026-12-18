@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b126abmg52p4i"]
+
+[ext_resource type="Script" uid="uid://bybxtjw01hy4b" path="res://main/entity/character.gd" id="1_ksjp5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ksjp5"]
+
+[node name="Character" type="CharacterBody3D" unique_id=220268979 node_paths=PackedStringArray("component_root")]
+script = ExtResource("1_ksjp5")
+component_root = NodePath("ComponentRoot")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1297239905]
+layers = 32
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1266397027]
+shape = SubResource("BoxShape3D_ksjp5")
+
+[node name="ComponentRoot" type="Node" parent="." unique_id=759910863]
+
+[node name="Decal" type="Decal" parent="." unique_id=182917347]
+modulate = Color(0, 0, 0, 0.4)
+cull_mask = 1048543

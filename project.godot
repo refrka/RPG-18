@@ -158,6 +158,10 @@ interact={
 )]
 }
 
+[layer_names]
+
+3d_render/layer_6="CharacterSprite"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d1bchpwt1dh0q"]
+
+[ext_resource type="PackedScene" uid="uid://b126abmg52p4i" path="res://main/entity/character.tscn" id="1_2chs0"]
+[ext_resource type="Texture2D" uid="uid://dt8oci0l8iowb" path="res://textures/characters/player_sprite_sheet_texture.png" id="2_urhld"]
+[ext_resource type="Texture2D" uid="uid://bfrevylqaoiyj" path="res://textures/character_shadow_decal_texture.png" id="3_42r27"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_urhld"]
+size = Vector3(0.6279297, 0.203125, 0.2368164)
+
+[node name="Player" unique_id=220268979 instance=ExtResource("1_2chs0")]
+
+[node name="Sprite3D" parent="." index="0" unique_id=1297239905]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0)
+offset = Vector2(0, 16)
+pixel_size = 0.05
+texture_filter = 0
+texture = ExtResource("2_urhld")
+hframes = 8
+vframes = 4
+
+[node name="CollisionShape3D" parent="." index="1" unique_id=1266397027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1419026, -0.034148067)
+shape = SubResource("BoxShape3D_urhld")
+
+[node name="Decal" parent="." index="3" unique_id=182917347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057617188, 0, 0)
+size = Vector3(0.7988281, 7.8799133, 0.20898438)
+texture_albedo = ExtResource("3_42r27")
