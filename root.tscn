@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://fdy2xlrd84sm"]
+
+[ext_resource type="Script" uid="uid://cknue6rsrq0on" path="res://root.gd" id="1_pq8q7"]
+[ext_resource type="PackedScene" uid="uid://cdo0ir5dksgb4" path="res://debug_scene.tscn" id="2_pyidc"]
+
+[node name="Root" type="Node" unique_id=1432697562]
+script = ExtResource("1_pq8q7")
+launch_mode = 1
+launch_scenes = Dictionary[int, PackedScene]({
+1: ExtResource("2_pyidc")
+})
